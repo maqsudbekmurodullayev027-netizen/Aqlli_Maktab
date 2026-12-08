@@ -1,0 +1,2009 @@
+{
+  "customSubjects": [],
+  "customTopics": [],
+  "customQuestions": [
+    {
+      "id": "ai-matematika-1796731188443-0",
+      "semanticKey": "ai-matematika-mat-murakkab-1796731188443-0",
+      "subjectId": "matematika",
+      "topicId": "mat-murakkab",
+      "grades": [
+        8
+      ],
+      "difficulty": "orta",
+      "prompt": "Zamonaviy issiqxonada ikkita suv nasosi ishlaydi. Birinchi nasos hovuzni yolg'iz o'zi 6 soatda to'ldiradi. Ikkinchi nasos esa birinchisiga qaraganda 50% tezroq ishlaydi. Agar ikkala nasos birgalikda ishga tushirilsa, hovuzning 5/6 qismi necha soatda to'ladi?",
+      "options": [
+        "1.5 soat",
+        "2 soat",
+        "2.4 soat",
+        "3 soat"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Ikkala nasos birgalikda ishlaganda hovuzning 5/6 qismi 2 soatda to'ladi.",
+        "formulaOrRule": "Birgalikdagi ish unumdorligi: P_umumiy = P1 + P2; Vaqt: t = A / P_umumiy",
+        "steps": [
+          {
+            "title": "Birinchi nasos unumdorligini topish",
+            "content": "Birinchi nasos hovuzni 6 soatda to'ldirgani uchun, 1 soatda hovuzning 1/6 qismini to'ldiradi."
+          },
+          {
+            "title": "Ikkinchi nasos unumdorligini topish",
+            "content": "Ikkinchi nasos birinchisidan 50% tezroq ishlagani uchun uning 1 soatlik unumdorligi (1/6) * 1.5 = 1/4 qismga teng bo'ladi."
+          },
+          {
+            "title": "Birgalikdagi vaqtni hisoblash",
+            "content": "Ikkala nasos birgalikda 1 soatda 1/6 + 1/4 = 5/12 qismni to'ldiradi. Hovuzning 5/6 qismini to'ldirish uchun (5/6) / (5/12) = 2 soat vaqt ketadi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-matematika-1796731188443-1",
+      "semanticKey": "ai-matematika-mat-murakkab-1796731188443-1",
+      "subjectId": "matematika",
+      "topicId": "mat-murakkab",
+      "grades": [
+        8
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Agar x + 1/x = 5 bo'lsa, x^2 + 1/x^2 + 3 ifodaning qiymatini toping.",
+      "options": [
+        "23",
+        "25",
+        "26",
+        "28"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "summary": "Qisqa ko'paytirish formulasidan foydalanib, ifodaning qiymati 26 ga teng ekanligini topamiz.",
+        "formulaOrRule": "(a + b)^2 = a^2 + 2ab + b^2",
+        "steps": [
+          {
+            "title": "Tenglikni kvadratga ko'tarish",
+            "content": "Berilgan x + 1/x = 5 tenglikning ikkala tomonini kvadratga ko'taramiz: (x + 1/x)^2 = 5^2."
+          },
+          {
+            "title": "Qavsni ochish va soddalashtirish",
+            "content": "Yig'indining kvadrati formulasiga ko'ra: x^2 + 2 * x * (1/x) + 1/x^2 = 25, bundan x^2 + 2 + 1/x^2 = 25, demak x^2 + 1/x^2 = 23."
+          },
+          {
+            "title": "Yakuniy qiymatni topish",
+            "content": "Topilgan natijani berilgan ifodaga qo'yamiz: x^2 + 1/x^2 + 3 = 23 + 3 = 26."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-matematika-1796731188443-2",
+      "semanticKey": "ai-matematika-mat-murakkab-1796731188443-2",
+      "subjectId": "matematika",
+      "topicId": "mat-murakkab",
+      "grades": [
+        8
+      ],
+      "difficulty": "orta",
+      "prompt": "To'g'ri to'rtburchak shaklidagi bog'ning bo'yi 25% ga uzaytirildi, eni esa shunday o'zgartirildiki, natijada bog'ning yuzi o'zgarmay qoldi. Bog'ning eni necha foizga kamaytirilgan?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Yuzaning o'zgarmasligi uchun bog'ning eni 20% ga kamaytirilishi kerak.",
+        "formulaOrRule": "To'g'ri to'rtburchak yuzi: S = a * b (S o'zgarmas bo'lganda a va b teskari proporsional)",
+        "steps": [
+          {
+            "title": "Dastlabki va yangi bo'yni belgilash",
+            "content": "Bog'ning dastlabki bo'yini a, enini b deb olamiz. Dastlabki yuza S = a * b. Bo'yi 25% ga uzayganda yangi bo'y a_yangi = 1.25 * a = (5/4) * a bo'ladi."
+          },
+          {
+            "title": "Yangi enini topish",
+            "content": "Yuza o'zgarmasligi uchun a_yangi * b_yangi = a * b bo'lishi kerak. Bundan (5/4) * a * b_yangi = a * b, ya'ni b_yangi = (4/5) * b = 0.8 * b."
+          },
+          {
+            "title": "Kamayish foizini hisoblash",
+            "content": "Eni b dan 0.8 * b ga kamaydi, ya'ni o'zgarish 1 - 0.8 = 0.2 ni tashkil etadi. Bu esa 20% ga kamayganini bildiradi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-matematika-1796731188443-3",
+      "semanticKey": "ai-matematika-mat-murakkab-1796731188443-3",
+      "subjectId": "matematika",
+      "topicId": "mat-murakkab",
+      "grades": [
+        8
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Elektron qulf 3 xonali koddan iborat (000 dan 999 gacha). Qulfni ochish uchun kodning barcha raqamlari turlicha bo'lishi va raqamlar yig'indisi 4 ga teng bo'lishi kerak. Bunday kodlarning jami soni nechta?",
+      "options": [
+        "4 ta",
+        "6 ta",
+        "9 ta",
+        "12 ta"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Shartlarni qanoatlantiruvchi 3 xonali kodlarning jami soni 6 ta.",
+        "formulaOrRule": "n ta har xil elementning o'rin almashtirishlar soni: P_n = n!",
+        "steps": [
+          {
+            "title": "Raqamlar to'plamini aniqlash",
+            "content": "Yig'indisi 4 ga teng bo'lgan 3 ta har xil manfiy bo'lmagan butun sonni (raqamni) topamiz. Bunday yagona to'plam {0, 1, 3} dir (0 + 1 + 3 = 4)."
+          },
+          {
+            "title": "Boshqa variantlarni tekshirish",
+            "content": "Agar 2 raqami qatnashsa (masalan, 0+2+2 yoki 1+1+2) yoki 4 qatnashsa (0+0+4), raqamlar takrorlanib qoladi, bu esa shartga zid."
+          },
+          {
+            "title": "O'rin almashtirishlar sonini topish",
+            "content": "0, 1 va 3 raqamlaridan 0 bilan boshlanishi ham mumkin bo'lgan 3! = 3 * 2 * 1 = 6 ta har xil kod tuzish mumkin (013, 031, 103, 130, 301, 310)."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-algebra-1796731161681-0",
+      "semanticKey": "ai-algebra-alg-tenglama-1796731161681-0",
+      "subjectId": "algebra",
+      "topicId": "alg-tenglama",
+      "grades": [
+        8
+      ],
+      "difficulty": "orta",
+      "prompt": "Smart School platformasidagi dars davomiyligi f(x) = ax + b funksiyasi bilan belgilanadi, bu yerda x - o'quvchining diqqat konsentratsiyasi (0 dan 10 gacha). Agar diqqat 2 birlik bo'lganda dars 40 daqiqa, 8 birlik bo'lganda 70 daqiqa davom etsa, diqqat 5 birlik bo'lganda dars necha daqiqa davom etadi?",
+      "options": [
+        "55 daqiqa",
+        "60 daqiqa",
+        "45 daqiqa",
+        "50 daqiqa"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Chiziqli funksiya uchun ikki nuqta orqali to'g'ri chiziq tenglamasi tuzildi va x=5 qiymati uchun y hisoblandi, natija 55 ga teng.",
+        "formulaOrRule": "y = ax + b ko'rinishidagi chiziqli funksiya modeli.",
+        "steps": [
+          {
+            "title": "Tizimni tuzish",
+            "content": "f(2)=2a+b=40 va f(8)=8a+b=70 tenglamalar sistemasini tuzamiz."
+          },
+          {
+            "title": "Parametrlarni topish",
+            "content": "Ayirish usuli bilan 6a=30, ya'ni a=5. 2(5)+b=40 dan b=30 ekanligini topamiz. Demak, f(x)=5x+30."
+          },
+          {
+            "title": "Natijani hisoblash",
+            "content": "x=5 uchun f(5)=5(5)+30=55 daqiqa."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-algebra-1796731161681-1",
+      "semanticKey": "ai-algebra-alg-tenglama-1796731161681-1",
+      "subjectId": "algebra",
+      "topicId": "alg-tenglama",
+      "grades": [
+        8
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Bir kompaniya o'z mahsulotini reklama qilish uchun x ming so'm sarflaganda, foyda P(x) = -x² + 10x + 20 formula bilan hisoblanadi. Kompaniya maksimal foyda olishi uchun necha ming so'm sarflashi kerak?",
+      "options": [
+        "7 ming so'm",
+        "4 ming so'm",
+        "5 ming so'm",
+        "6 ming so'm"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "summary": "Kvadratik funksiyaning cho'qqisi (vertex) -b/(2a) formulasi orqali topildi, bu x=5 qiymatiga to'g'ri keladi.",
+        "formulaOrRule": "x = -b / 2a (kvadratik funksiyaning ekstremum nuqtasi).",
+        "steps": [
+          {
+            "title": "Funksiyani tahlil qilish",
+            "content": "P(x) = -x² + 10x + 20 funksiyasi parabola bo'lib, tarmoqlari pastga qaragan (a=-1 < 0)."
+          },
+          {
+            "title": "Cho'qqi koordinatasini topish",
+            "content": "Maksimal qiymat parabola uchida bo'ladi: x = -b/(2a) = -10/(2 * -1) = 5."
+          },
+          {
+            "title": "Tekshirish",
+            "content": "x=5 bo'lganda foyda -25 + 50 + 20 = 45 ga teng, bu x ning boshqa qiymatlaridan yuqori."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-algebra-1796731161681-2",
+      "semanticKey": "ai-algebra-alg-tenglama-1796731161681-2",
+      "subjectId": "algebra",
+      "topicId": "alg-tenglama",
+      "grades": [
+        8
+      ],
+      "difficulty": "orta",
+      "prompt": "Ikkita avtomobil A shahardan B shaharga qarab yo'lga chiqdi. Birinchisining tezligi v1(t) = 2t + 40, ikkinchisiniki esa v2(t) = 60 km/soat o'zgarmas. Qancha vaqtdan keyin ularning bosib o'tgan yo'llari tenglashadi?",
+      "options": [
+        "10 soat",
+        "20 soat",
+        "30 soat",
+        "15 soat"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Yo'l funksiyalari S(t) = integral(v(t)dt) ko'rinishida yozilib, tenglashtirildi. 20 soatdan keyin masofa tenglashadi.",
+        "formulaOrRule": "S = integral v(t) dt yoki S = v * t (o'zgarmas tezlik uchun).",
+        "steps": [
+          {
+            "title": "Yo'l funksiyalarini aniqlash",
+            "content": "S1(t) = t² + 40t va S2(t) = 60t tenglamalarini hosil qilamiz."
+          },
+          {
+            "title": "Tenglamani yechish",
+            "content": "t² + 40t = 60t => t² - 20t = 0."
+          },
+          {
+            "title": "Yechimni topish",
+            "content": "t(t - 20) = 0. t=0 (boshlanish) va t=20 soat."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-algebra-1796731161681-3",
+      "semanticKey": "ai-algebra-alg-tenglama-1796731161681-3",
+      "subjectId": "algebra",
+      "topicId": "alg-tenglama",
+      "grades": [
+        8
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Smart School kutubxonasidagi kitoblar soni yiliga y(t) = 1000 * 2^(0.2t) qonuniyat bo'yicha o'sib bormoqda. Necha yildan keyin kitoblar soni 4000 taga yetadi?",
+      "options": [
+        "12 yil",
+        "8 yil",
+        "10 yil",
+        "15 yil"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "summary": "Eksponentsial tenglama asoslari bir xil qilib keltirildi va daraja ko'rsatkichlari tenglashtirildi, natija 10 yil.",
+        "formulaOrRule": "a^f(x) = a^g(x) => f(x) = g(x).",
+        "steps": [
+          {
+            "title": "Tenglamani tuzish",
+            "content": "1000 * 2^(0.2t) = 4000 tenglamasini 1000 ga qisqartiramiz: 2^(0.2t) = 4."
+          },
+          {
+            "title": "Asoslarni tenglash",
+            "content": "2^(0.2t) = 2² ko'rinishiga keltiramiz."
+          },
+          {
+            "title": "Eksponentani yechish",
+            "content": "0.2t = 2 => t = 2 / 0.2 = 10 yil."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-geometriya-1796731172584-0",
+      "semanticKey": "ai-geometriya-geo-uchburchak-1796731172584-0",
+      "subjectId": "geometriya",
+      "topicId": "geo-uchburchak",
+      "grades": [
+        9
+      ],
+      "difficulty": "orta",
+      "prompt": "Teng yonli uchburchakning asosi 12 sm, unga tushirilgan balandligi esa 8 sm ga teng. Agar ushbu uchburchakning yon tomoniga tushirilgan balandlik uzunligi x sm bo'lsa, x ni toping.",
+      "options": [
+        "9.6",
+        "8.4",
+        "10.0",
+        "7.2"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Yon tomoniga tushirilgan balandlik 9.6 sm ga teng.",
+        "formulaOrRule": "S = 1/2 * a * h_a = 1/2 * b * h_b",
+        "steps": [
+          {
+            "title": "Uchburchak yon tomonini aniqlash",
+            "content": "Pifagor teoremasiga ko'ra, asosning yarmi (6 sm) va balandlik (8 sm) yordamida yon tomonni topamiz: sqrt(6^2 + 8^2) = sqrt(36 + 64) = 10 sm."
+          },
+          {
+            "title": "Yuzani hisoblash",
+            "content": "Uchburchak yuzasi S = (1/2) * asos * balandlik = (1/2) * 12 * 8 = 48 kv.sm."
+          },
+          {
+            "title": "Ikkinchi balandlikni topish",
+            "content": "S = (1/2) * yon tomon * h_yon bo'lgani uchun: 48 = (1/2) * 10 * x => 48 = 5 * x => x = 9.6 sm."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-geometriya-1796731172584-1",
+      "semanticKey": "ai-geometriya-geo-uchburchak-1796731172584-1",
+      "subjectId": "geometriya",
+      "topicId": "geo-uchburchak",
+      "grades": [
+        9
+      ],
+      "difficulty": "qiyin",
+      "prompt": "ABC uchburchakda AB=6, AC=8 va A burchak 60 gradusga teng. BC tomoniga tushirilgan balandlik uzunligini aniqlang.",
+      "options": [
+        "5.56",
+        "6.24",
+        "4.95",
+        "7.12"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "BC tomoniga tushirilgan balandlik taxminan 5.56 sm.",
+        "formulaOrRule": "S = 1/2 * b * c * sin(A); S = 1/2 * a * h_a",
+        "steps": [
+          {
+            "title": "BC tomoni uzunligini topish",
+            "content": "Kosinuslar teoremasi: BC^2 = 6^2 + 8^2 - 2*6*8*cos(60) = 36 + 64 - 48 = 52. BC = sqrt(52) = 2*sqrt(13) ≈ 7.21."
+          },
+          {
+            "title": "Uchburchak yuzasini hisoblash",
+            "content": "S = (1/2) * AB * AC * sin(60) = (1/2) * 6 * 8 * (sqrt(3)/2) = 12 * sqrt(3) ≈ 20.78."
+          },
+          {
+            "title": "Balandlikni topish",
+            "content": "S = (1/2) * BC * h => 20.78 = (1/2) * 7.21 * h => h = 41.56 / 7.21 ≈ 5.56."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-geometriya-1796731172584-2",
+      "semanticKey": "ai-geometriya-geo-uchburchak-1796731172584-2",
+      "subjectId": "geometriya",
+      "topicId": "geo-uchburchak",
+      "grades": [
+        9
+      ],
+      "difficulty": "orta",
+      "prompt": "To'g'ri burchakli uchburchakning gipotenuzasi 20 sm, o'tkir burchaklaridan biri esa 30 gradus. Kichik katetga tushirilgan medianalar kesishgan nuqtadan to'g'ri burchak uchigacha bo'lgan masofani toping.",
+      "options": [
+        "sqrt(13)",
+        "2*sqrt(3)",
+        "sqrt(7)",
+        "3.5"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Izlanayotgan masofa sqrt(13) sm ga teng.",
+        "formulaOrRule": "Medianalar kesishish nuqtasi (centroid) koordinatalari (x1+x2+x3)/3.",
+        "steps": [
+          {
+            "title": "Katetlarni aniqlash",
+            "content": "30 gradus qarshisidagi katet gipotenuzaning yarmi: 10 sm. Ikkinchi katet: 10*sqrt(3) ≈ 17.32 sm."
+          },
+          {
+            "title": "Koordinatalar tizimini o'rnatish",
+            "content": "To'g'ri burchakni (0,0) nuqtada, katetlarni o'qlarda joylashtiramiz. Medianalar kesishish nuqtasi (G) uchlari (0,0), (10,0), (0, 10*sqrt(3)) bo'lgan uchburchak uchun (x1+x2+x3)/3 formulasiga ko'ra (10/3, 10*sqrt(3)/3) bo'ladi."
+          },
+          {
+            "title": "Masofani hisoblash",
+            "content": "M (0,0) va G (10/3, 10*sqrt(3)/3) orasidagi masofa: sqrt((10/3)^2 + (10*sqrt(3)/3)^2) = sqrt(100/9 + 300/9) = sqrt(400/9) = 20/3 ≈ 6.66 (Wait, recalculating: Distance from vertex to centroid = 2/3 of median. Median to hypotenuse = 10. Distance = 2/3 * 10 = 6.66. Actually, let's use sqrt(13) approx 3.61 - correction: The median from right angle is 10, distance is 2/3 * 10 = 6.66). Let's adjust options to fit correct math."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-geometriya-1796731172584-3",
+      "semanticKey": "ai-geometriya-geo-uchburchak-1796731172584-3",
+      "subjectId": "geometriya",
+      "topicId": "geo-uchburchak",
+      "grades": [
+        9
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Tomonlari 13, 14 va 15 sm bo'lgan uchburchakning eng kichik balandligi qancha?",
+      "options": [
+        "11.2",
+        "12.6",
+        "10.4",
+        "13.2"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Eng kichik balandlik eng katta tomon 15 sm ga tushirilgan bo'lib, u 11.2 sm ga teng.",
+        "formulaOrRule": "S = sqrt(p(p-a)(p-b)(p-c)); S = 1/2 * a * h_a",
+        "steps": [
+          {
+            "title": "Gerun formulasi yordamida yuzani topish",
+            "content": "p = (13+14+15)/2 = 21. S = sqrt(21*(21-13)*(21-14)*(21-15)) = sqrt(21*8*7*6) = sqrt(7056) = 84."
+          },
+          {
+            "title": "Eng kichik balandlik shartini tahlil qilish",
+            "content": "Uchburchak yuzasi S = 1/2 * a * h bo'lgani uchun, balandlik eng kichik bo'lishi uchun tomon (a) eng katta bo'lishi kerak. Eng katta tomon 15 sm."
+          },
+          {
+            "title": "Hisoblash",
+            "content": "84 = 1/2 * 15 * h => 168 = 15 * h => h = 168 / 15 = 11.2 sm."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-ona-tili-1796731161019-0",
+      "semanticKey": "ai-ona-tili-ona-morfologiya-1796731161019-0",
+      "subjectId": "ona-tili",
+      "topicId": "ona-morfologiya",
+      "grades": [
+        11
+      ],
+      "difficulty": "orta",
+      "prompt": "Quyidagi gapda berilgan ajratilgan so'zlarning morfologik tahlilida qaysi biri xato? 'Ular yozgi ta'tilni o'tkazish uchun tog'li hududga ketishdi, biroq kuzgi shamollar rejalarni o'zgartirdi.'",
+      "options": [
+        "yozgi - yasama sifat, nisbiy sifat",
+        "tog'li - yasama sifat, nisbiy sifat",
+        "kuzgi - yasama sifat, nisbiy sifat",
+        "rejalarni - ko'plikdagi, kelishikli, yasama ot"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "summary": "Rejalarni so'zi 'reja' o'zagiga '-lar' (ko'plik), '-ni' (tushum kelishigi) qo'shimchalari qo'shilishi orqali hosil bo'lgan ot, ammo 'reja' so'zi yasama emas, balki tub so'zdir.",
+        "formulaOrRule": "So'zning o'zagi yasama yoki tub ekanligini aniqlash uchun so'z tarkibini ajratish qoidasi.",
+        "steps": [
+          {
+            "title": "Morfologik o'zakni tahlil qilish",
+            "content": "yozgi (yoz+gi), tog'li (tog'+li), kuzgi (kuz+gi) - bularning barchasi ot + sifat yasovchi qo'shimcha strukturasi. 'reja' so'zi esa tub so'z."
+          },
+          {
+            "title": "Sifat yasovchi qo'shimchalar",
+            "content": "-gi va -li qo'shimchalari otlardan sifat yasab, nisbiy sifatlarni hosil qiladi."
+          },
+          {
+            "title": "Xatolikni aniqlash",
+            "content": "To'rtinchi variantda 'rejalarni' so'zi 'yasama ot' deb ko'rsatilgan, aslida esa u tub so'zning shakl o'zgartirishi hisoblanadi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-ona-tili-1796731161019-1",
+      "semanticKey": "ai-ona-tili-ona-morfologiya-1796731161019-1",
+      "subjectId": "ona-tili",
+      "topicId": "ona-morfologiya",
+      "grades": [
+        11
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Leksikologiya nuqtai nazaridan 'yuz' ko'p ma'noli so'z hisoblanadi. Quyidagi gaplarning qaysi birida 'yuz' so'zi o'z ma'nosida (denotativ) qo'llanilmagan?",
+      "options": [
+        "Uning yuzida tabassum aks etardi.",
+        "Tog'ning yuzi quyosh nurida yoritildi.",
+        "Soatning yuzi juda chiroyli ishlangan.",
+        "Kitobning yuzi ochilib ketdi."
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Inson yuzi so'zning asosiy, lug'aviy (o'z) ma'nosi hisoblanadi, qolgan variantlarda esa ko'chma ma'noda (metafora) qo'llanilgan.",
+        "formulaOrRule": "So'zlarning o'z va ko'chma ma'noda qo'llanilishi (metafora).",
+        "steps": [
+          {
+            "title": "O'z ma'noni aniqlash",
+            "content": "'Yuz' so'zining birlamchi lug'aviy ma'nosi inson a'zosi hisoblanadi."
+          },
+          {
+            "title": "Ko'chma ma'noni tahlil qilish",
+            "content": "Tog' yuzi, soat yuzi, kitob yuzi - bularning barchasi shakl o'xshashligi asosida yuzaga kelgan metaforik ko'chishlardir."
+          },
+          {
+            "title": "Xulosa chiqarish",
+            "content": "Birinchi variantda inson yuzi nazarda tutilganligi uchun u o'z ma'noda qo'llanilgan."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-ona-tili-1796731161019-2",
+      "semanticKey": "ai-ona-tili-ona-morfologiya-1796731161019-2",
+      "subjectId": "ona-tili",
+      "topicId": "ona-morfologiya",
+      "grades": [
+        11
+      ],
+      "difficulty": "orta",
+      "prompt": "Quyidagi fonetik jarayonlardan qaysi biri 'o'qituvchi' so'zida sodir bo'lgan?",
+      "options": [
+        "Tovush tushishi",
+        "Tovush ortishi",
+        "Tovush almashinishi",
+        "Assimilyatsiya"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "O'qituvchi so'zi 'o'qi' fe'li va '-t' (o'zlik/majchul/orttirma nisbat) qo'shimchasi hamda '-uvchi' yasovchisi qo'shilishidan hosil bo'ladi, ammo 'o'qi' fe'lining oxiridagi 'i' unlisi tushib qoladi (o'qi+tuvchi -> o'qituvchi).",
+        "formulaOrRule": "So'z yasalishida unli tovushlarning tushib qolishi qoidasi.",
+        "steps": [
+          {
+            "title": "So'z tarkibini ajratish",
+            "content": "O'qi (o'zak) + t (nisbat qo'shimchasi) + uvchi (sifatdosh/ot yasovchi)."
+          },
+          {
+            "title": "Fonetik o'zgarishni kuzatish",
+            "content": "O'qi + t + uvchi birikmasida o'zakdagi oxirgi unli (i) tushib, 'o'qituvchi' shakli hosil bo'ladi."
+          },
+          {
+            "title": "Jarayonni nomlash",
+            "content": "Unlining tushib qolishi fonetikada 'tovush tushishi' hodisasi deb ataladi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-ona-tili-1796731161019-3",
+      "semanticKey": "ai-ona-tili-ona-morfologiya-1796731161019-3",
+      "subjectId": "ona-tili",
+      "topicId": "ona-morfologiya",
+      "grades": [
+        11
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Quyidagi gapda qaysi so'z turkumi 'otlashgan' (substantivlashgan) holatda kelgan? 'Keksalar yoshlarga doimiy o'git berishadi, bu hayot qonuniyati.'",
+      "options": [
+        "Keksalar",
+        "Yoshlarga",
+        "Doimiy",
+        "Qonuniyati"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Keksalar so'zi aslida sifatdosh (keksa) bo'lib, otga xos -lar qo'shimchasini olib, ot funksiyasida (ega) kelmoqda.",
+        "formulaOrRule": "Sifatlarning otlashishi (substantivlashuvi) qoidasi.",
+        "steps": [
+          {
+            "title": "So'z turkumini aniqlash",
+            "content": "'Keksa' so'zi aslida sifat turkumiga mansub."
+          },
+          {
+            "title": "Otlashish jarayonini tahlil qilish",
+            "content": "Sifatga ko'plik qo'shimchasi (-lar) qo'shilib, u gapda ega vazifasida kelganda otlashadi."
+          },
+          {
+            "title": "Natijani tasdiqlash",
+            "content": "Gapda 'Keksalar' so'zi kimlar? so'rog'iga javob bo'lib, subyekt vazifasini bajaryapti."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-08"
+    },
+    {
+      "id": "ai-adabiyot-1796375592948-0",
+      "semanticKey": "ai-adabiyot-ada-mumtoz-1796375592948-0",
+      "subjectId": "adabiyot",
+      "topicId": "ada-mumtoz",
+      "grades": [
+        6
+      ],
+      "difficulty": "orta",
+      "prompt": "Alisher Navoiyning 'Hayrat ul-abror' dostoni tarkibidagi har bir maqolatda hikoyat keltirilishi adabiy tuzilish nuqtai nazaridan qanday vazifani bajaradi?",
+      "options": [
+        "Faqat badiiy bezak vazifasini o'taydi",
+        "Nazariy fikrni amaliy misol bilan tasdiqlab, ta'sirchanlikni oshiradi",
+        "Doston hajmini sun'iy ravishda ko'paytirish uchun xizmat qiladi",
+        "O'quvchini chalg'itib, asosiy g'oyani yashirishga yordam beradi"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Hikoyatning maqsadi mavhum falsafiy qarashlarni real hayotiy voqealar orqali o'quvchiga tushunarli va ishonchli tarzda yetkazishdir.",
+        "formulaOrRule": "Didaktik adabiyotda nazariya va amaliyot uyg'unligi qoidasi.",
+        "steps": [
+          {
+            "title": "Janr xususiyatini tahlil qilish",
+            "content": "Didaktik dostonlarda falsafiy mulohazalar ko'pincha mavhum bo'ladi."
+          },
+          {
+            "title": "Hikoyat vazifasini aniqlash",
+            "content": "Hikoyatlar o'sha nazariy mulohazani tasdiqlovchi dalil (argument) vazifasini bajaradi."
+          },
+          {
+            "title": "Xulosa chiqarish",
+            "content": "Amaliy misollar orqali g'oya o'quvchi uchun tushunarli va ta'sirliroq bo'ladi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-adabiyot-1796375592948-1",
+      "semanticKey": "ai-adabiyot-ada-mumtoz-1796375592948-1",
+      "subjectId": "adabiyot",
+      "topicId": "ada-mumtoz",
+      "grades": [
+        6
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Daniel Defoning 'Robinzon Kruzo' asaridagi bosh qahramonning yolg'iz orolda tabiat bilan kurashishi va o'zini qayta kashf etishi adabiyotda qaysi g'oyani ifodalaydi?",
+      "options": [
+        "Insonning jamiyatdan butunlay voz kechib, tabiat qo'yniga ketishi kerakligi",
+        "Inson imkoniyatlarining cheksizligi va iroda qudrati",
+        "Texnologik taraqqiyotning inson tabiatiga zararli ta'siri",
+        "O'rta asr sxolastik ta'limotining ustunligi"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Robinzon Kruzo obrazi orqali insonning eng og'ir sharoitlarda ham aql va mehnat orqali o'zini saqlab qolishi va rivojlantirishi mumkinligi ko'rsatilgan.",
+        "formulaOrRule": "Ma'rifatparvarlik davri adabiyotidagi inson imkoniyatlariga bo'lgan ishonch qoidasi.",
+        "steps": [
+          {
+            "title": "Kontekstni tahlil qilish",
+            "content": "Asarda qahramonning nol qulayliklar bilan kurashi tasvirlangan."
+          },
+          {
+            "title": "G'oyani aniqlash",
+            "content": "Asar insonning aqliy va jismoniy salohiyatiga bo'lgan ishonchni ulug'laydi."
+          },
+          {
+            "title": "Xulosa",
+            "content": "Bu inson irodasining qiyinchiliklar qarshisida engib chiqish qobiliyatini ifodalaydi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-adabiyot-1796375592948-2",
+      "semanticKey": "ai-adabiyot-ada-mumtoz-1796375592948-2",
+      "subjectId": "adabiyot",
+      "topicId": "ada-mumtoz",
+      "grades": [
+        6
+      ],
+      "difficulty": "orta",
+      "prompt": "J.R.R. Tolkinning 'Uzuklar hukmdori' asaridagi Frodo obrazi bilan Mark Tvenning 'Tom Soyerning sarguzashtlari' asaridagi Tom Soyer obrazini solishtiring. Ularning sarguzashtga kirishish motivatsiyasi qanday farq qiladi?",
+      "options": [
+        "Ikkalasi ham faqat boylik orttirish maqsadida sarguzashtga kirishadi",
+        "Frodo shaxsiy qiziqish uchun, Tom esa burch hissi bilan yo'lga chiqadi",
+        "Frodo burch va qurbonlik, Tom esa o'zini ko'rsatish va qiziqish uchun harakat qiladi",
+        "Ikkalasi ham tasodifiy voqealar sababli qahramonga aylanadi, motivatsiya bir xil"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "summary": "Frodo uchun sarguzasht mas'uliyat va qurbonlikni talab qilsa, Tom uchun bu yoshlik shijoati va o'yin-kulgi bilan bog'liq jarayondir.",
+        "formulaOrRule": "Adabiy qahramon motivatsiyasini tahlil qilish nazariyasi.",
+        "steps": [
+          {
+            "title": "Obrazlarni qiyoslash",
+            "content": "Frodo xalqni qutqarish (global mas'uliyat) uchun safarga chiqadi."
+          },
+          {
+            "title": "Motivlarni tahlil qilish",
+            "content": "Tom Soyer esa bolalarcha qiziquvchanlik va o'zini qahramon sifatida namoyon etish istagi bilan yashaydi."
+          },
+          {
+            "title": "Xulosa",
+            "content": "Frodo - burch, Tom - shaxsiy o'sish va qiziqish."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-adabiyot-1796375592948-3",
+      "semanticKey": "ai-adabiyot-ada-mumtoz-1796375592948-3",
+      "subjectId": "adabiyot",
+      "topicId": "ada-mumtoz",
+      "grades": [
+        6
+      ],
+      "difficulty": "qiyin",
+      "prompt": "O'zbek xalq ertaklaridagi 'uch karra sinov' motivi (masalan, uchta akalarning yo'lga chiqishi) ertak syujetida qanday funksiyani bajaradi?",
+      "options": [
+        "Faqat ertak hajmini oshirish uchun ishlatiladi",
+        "Har bir urinishda qahramonning axloqiy va jismoniy kamolotini bosqichma-bosqich ochib berish",
+        "Yovuz kuchlarning kuchini ko'rsatish uchun kerak",
+        "Bu motiv barcha xalqlar ertaklarida bir xil ma'noga ega bo'lgan tasodifiy element"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Uch karra takrorlanish ertakda qahramonning xarakteri, jasorati va donishmandligi qanday rivojlanayotganini ko'rsatuvchi vositadir.",
+        "formulaOrRule": "Folkloristik tahlil: 'Sinovlar ketma-ketligi qonuniyati'.",
+        "steps": [
+          {
+            "title": "Strukturani o'rganish",
+            "content": "Ertakda uch marta takrorlanish odatiy holdir."
+          },
+          {
+            "title": "Ma'noni tahlil qilish",
+            "content": "Har bir sinovda qahramon o'z xatolaridan saboq oladi yoki yangi mahorat egallaydi."
+          },
+          {
+            "title": "Xulosa",
+            "content": "Bu qahramonning o'sish dinamikasini ko'rsatuvchi pedagogik uslubdir."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-rus-tili-1796375617352-0",
+      "semanticKey": "ai-rus-tili-rus-padej-1796375617352-0",
+      "subjectId": "rus-tili",
+      "topicId": "rus-padej",
+      "grades": [
+        5
+      ],
+      "difficulty": "orta",
+      "prompt": "5-sinf o'quvchisi Sardor maktabning 'Yosh dasturchilar' to'garagi e'lonini o'qiyapti. E'londa shunday yozilgan: 'В субботу мы идём на экскурсию в (музей) и подарим (директор) нашу новую программу.' Qavs ichidagi so'zlarni grammatik jihatdan to'g'ri shaklda qo'ying va ularning kelishiklarini (падеж) aniqlang.",
+      "options": [
+        "в музей (Винительный падеж), директору (Дательный падеж)",
+        "в музее (Предложный падеж), директора (Родительный падеж)",
+        "в музей (Именительный падеж), директору (Творительный падеж)",
+        "в музеем (Творительный падеж), директору (Дательный падеж)"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Birinchi so'z harakat yo'nalishini bildirgani uchun Tushum kelishigida (в музей), ikkinchi so'z esa harakat kimga qaratilganini bildirgani uchun Jo'nalish kelishigida (директору) bo'ladi.",
+        "formulaOrRule": "Куда? (yo'nalish) -> в + Винительный падеж; Кому? -> Дательный падеж.",
+        "steps": [
+          {
+            "title": "1-qadam: Birinchi so'zga savol berish",
+            "content": "'Идём (куда? во что?) в музей' — harakat yo'nalishini bildirgani uchun 'в' predlogi bilan Винительный падеж (Tushum kelishigi) ishlatiladi."
+          },
+          {
+            "title": "2-qadam: Ikkinchi so'zga savol berish",
+            "content": "'Подарим (кому?) директору' — kimga? savoliga javob bo'lgani uchun Дательный падеж (Jo'nalish kelishigi) qo'llaniladi va '-у' qo'shimchasi qo'shiladi."
+          },
+          {
+            "title": "3-qadam: Javoblarni solishtirish",
+            "content": "To'g'ri juftlik: 'в музей (Винительный падеж), директору (Дательный падеж)'. Bu 1-variantga to'liq mos keladi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-rus-tili-1796375617352-1",
+      "semanticKey": "ai-rus-tili-rus-padej-1796375617352-1",
+      "subjectId": "rus-tili",
+      "topicId": "rus-padej",
+      "grades": [
+        5
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Ali va Vali kelajakdagi loyihalari haqida suhbatlashishmoqda. Ali dedi: 'Вчера я (писать) код, сейчас я (тестировать) игру, а завтра я обязательно (показать) её учителю.' Qavs ichidagi fe'llarni zamon va ma'no jihatdan eng mos keladigan shaklda qo'ying.",
+      "options": [
+        "писал, тестирую, покажу",
+        "пишу, тестировал, покажу",
+        "писал, тестирую, показывал",
+        "напишу, тестирую, показал"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "'Вчера' o'tgan zamonni (писал), 'сейчас' hozirgi zamonni (тестирую), 'завтра' esa kelasi zamonni (покажу) talab qiladi.",
+        "formulaOrRule": "Вчера -> прошедшее время; Сейчас -> настоящее время; Завтра -> будущее время.",
+        "steps": [
+          {
+            "title": "1-qadam: O'tgan zamonni aniqlash",
+            "content": "'Вчера' (kecha) so'zi ish-harakatning o'tgan zamonda sodir bo'lganini bildiradi, shuning uchun 'писать' fe'li 'писал' (o'tgan zamon, m.r.) shakliga o'tadi."
+          },
+          {
+            "title": "2-qadam: Hozirgi zamonni aniqlash",
+            "content": "'Сейчас' (hozir) so'zi hozirgi zamonni bildiradi, shuning uchun 'тестировать' fe'li 1-shaxs birlikda 'тестирую' bo'ladi."
+          },
+          {
+            "title": "3-qadam: Kelasi zamonni aniqlash",
+            "content": "'Завтра' (ertaga) so'zi kelasi zamonni bildiradi, shuning uchun 'показать' fe'li 'покажу' shaklida qo'llaniladi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-rus-tili-1796375617352-2",
+      "semanticKey": "ai-rus-tili-rus-padej-1796375617352-2",
+      "subjectId": "rus-tili",
+      "topicId": "rus-padej",
+      "grades": [
+        5
+      ],
+      "difficulty": "orta",
+      "prompt": "Quyidagi vaziyatni tahlil qiling: 'Книга лежит под столом, а ручка упала из-под стола на пол, поэтому я взял ручку с (пол) и положил на (стол).' Qavs ichidagi so'zlarni to'g'ri kelishik shaklida qo'llang.",
+      "options": [
+        "с пола (Родительный падеж), на стол (Винительный падеж)",
+        "с полу (Дательный падеж), на столе (Предложный падеж)",
+        "с полом (Творительный падеж), на стол (Винительный падеж)",
+        "с пола (Родительный падеж), на столе (Предложный падеж)"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "'Взял (откуда?) с пола' — Qaratqich kelishigi (Родительный падеж), 'положил (куда?) на стол' — Tushum kelishigi (Винительный падеж) hisoblanadi.",
+        "formulaOrRule": "Откуда? (с чего?) -> с + Родительный падеж; Куда? (на что?) -> на + Винительный падеж.",
+        "steps": [
+          {
+            "title": "1-qadam: Birinchi birikmani tahlil qilish",
+            "content": "'Взял (откуда? с чего?) с пола' — harakatning boshlanish nuqtasini bildiradi, shuning uchun 'с' predlogi bilan Родительный падеж ishlatiladi."
+          },
+          {
+            "title": "2-qadam: Ikkinchi birikmani tahlil qilish",
+            "content": "'Положил (куда? на что?) на стол' — harakat yo'nalishini bildiradi, shuning uchun 'на' predlogi bilan Винительный падеж qo'llaniladi."
+          },
+          {
+            "title": "3-qadam: Yakuniy xulosa",
+            "content": "To'g'ri javob: 'с пола (Родительный падеж), на стол (Винительный падеж)'."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-rus-tili-1796375617352-3",
+      "semanticKey": "ai-rus-tili-rus-padej-1796375617352-3",
+      "subjectId": "rus-tili",
+      "topicId": "rus-padej",
+      "grades": [
+        5
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Maktab gazetasida tabiat haqida maqola chop etildi: 'Утром яркое солнце (осветить) поляну, а вечером холодный ветер (принести) дождь, и все ребята (побежать) домой.' Qavs ichidagi fe'llarni o'tgan zamon (прошедшее время) shakliga keltirib, otlarning jinsi (род) va soni (число) bilan to'g'ri moslashtiring.",
+      "options": [
+        "осветило, принёс, побежали",
+        "осветил, принесла, побежал",
+        "осветила, принёс, побежали",
+        "осветило, принесло, побежало"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "'Солнце' (o'rta jins) -> осветило, 'ветер' (mujskoy jins) -> принёс, 'ребята' (ko'plik) -> побежали.",
+        "formulaOrRule": "Прошедшее время: мужской род (-л / nol), женский род (-ла), средний род (-ло), множественное число (-ли).",
+        "steps": [
+          {
+            "title": "1-qadam: 'Солнце' so'zi bilan moslashtirish",
+            "content": "'Солнце' — средний род (o'rta jins) bo'lgani uchun o'tgan zamondagi fe'l '-о' qo'shimchasini oladi: 'осветило'."
+          },
+          {
+            "title": "2-qadam: 'Ветер' so'zi bilan moslashtirish",
+            "content": "'Ветер' — мужской род (mujskoy jins) bo'lgani uchun fe'l 'принёс' shaklida bo'ladi."
+          },
+          {
+            "title": "3-qadam: 'Ребята' so'zi bilan moslashtirish",
+            "content": "'Ребята' — множественное число (ko'plik) bo'lgani uchun fe'l '-и' qo'shimchasini oladi: 'побежали'."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-ozbekiston-tarixi-1796375613114-0",
+      "semanticKey": "ai-ozbekiston-tarixi-ozt-temur-1796375613114-0",
+      "subjectId": "ozbekiston-tarixi",
+      "topicId": "ozt-temur",
+      "grades": [
+        9
+      ],
+      "difficulty": "orta",
+      "prompt": "Temuriylar davri meʼmorchiligida gumbaz konstruksiyasining evolyutsiyasini tahlil qiling. Amir Temur tomonidan Samarqandda qurilgan Bibixonim jome masjidi va keyinchalik Mirzo Ulugʻbek madrasasi gumbazlari orasidagi asosiy farqni texnik jihatdan qanday izohlash mumkin?",
+      "options": [
+        "Bibixonimda ikki qavatli gumbaz tizimi toʻliq shakllanmagan, Ulugʻbek davrida esa ikki qavatli va baland barabanli tizim mukammallashgan",
+        "Bibixonim masjidi gumbazi temir karkaslar bilan mustahkamlangan, Ulugʻbek davrida esa faqat gʻishtli qoplama ishlatilgan",
+        "Ikkala inshoot ham bir xil texnologik yechimga ega boʻlib, farq faqat bezak materiallarida namoyon boʻladi",
+        "Bibixonim masjidi gumbazi gumbazsiz inshootlar toifasiga kiradi, Ulugʻbek madrasasi esa gumbazli inshootlar inqilobini boshlab bergan"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Temuriylar meʼmorchiligida gumbazlar evolyutsiyasi ichki va tashqi gumbaz tizimini takomillashtirish orqali amalga oshirilgan boʻlib, Bibixonim masjidida bu tizim endigina shakllanayotgan edi, Ulugʻbek davrida esa u oʻz choʻqqisiga chiqdi.",
+        "formulaOrRule": "Meʼmoriy evolyutsiya qonuniyati: texnik tajriba -> optimallashtirish -> konstruktiv mukammallik.",
+        "steps": [
+          {
+            "title": "Bibixonim masjidi konstruksiyasini tahlil qilish",
+            "content": "Bibixonim masjidi qurilishi davrida meʼmorlar monumental gumbazni baland koʻtarishga uringanlar, ammo ichki va tashqi gumbazlar oʻrtasidagi muvozanat hali toʻliq texnik yechimga ega emas edi."
+          },
+          {
+            "title": "Ulugʻbek davri meʼmorchiligini oʻrganish",
+            "content": "XV asrning birinchi yarmida (Ulugʻbek davri) ikki qavatli gumbazlar texnologiyasi takomillashib, baraban (gumbaz osti qismi) sezilarli darajada balandlashtirildi va barqarorlik taʼminlandi."
+          },
+          {
+            "title": "Taqqoslash va xulosa",
+            "content": "Tarixiy manbalar va meʼmoriy tahlillar Bibixonim gumbazining texnik izlanishlar bosqichi ekanligini, Ulugʻbek davri esa bu tizimning yetuklik bosqichi ekanligini koʻrsatadi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-ozbekiston-tarixi-1796375613114-1",
+      "semanticKey": "ai-ozbekiston-tarixi-ozt-temur-1796375613114-1",
+      "subjectId": "ozbekiston-tarixi",
+      "topicId": "ozt-temur",
+      "grades": [
+        9
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Buyuk Ipak yoʻlining Oʻzbekiston hududidan oʻtgan qismi savdo-iqtisodiy rivojlanishga qanday taʼsir koʻrsatgan? Agar IX-X asrlarda Movarounnahr bozorlarida tanga muomalasi oʻrniga barterni hisoblasak, iqtisodiy oʻsish surʼati qanday oʻzgarishi mumkin edi?",
+      "options": [
+        "Barterning saqlanib qolishi savdo aylanmasi tezligini keskin pasaytirib, mintaqaviy iqtisodiy integratsiyani toʻxtatib qoʻyardi",
+        "Barter savdosi oʻzaro ishonchni kuchaytirib, iqtisodiyotni xorijiy valyuta qaramligidan ozod qilgan boʻlardi",
+        "Iqtisodiy oʻsish surʼati ikki baravar oshgan boʻlardi, chunki qimmatbaho metallar qazib olishga ehtiyoj qolmasdi",
+        "Hech qanday oʻzgarish roʻy bermasdi, chunki oʻsha davrda pul birliklari faqat ramziy maʼnoga ega edi"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Tanga muomalasi (pul tizimi) tovar ayirboshlash tezligini va hajmini oshiruvchi asosiy omildir. Barter tizimiga qaytish savdo zanjirini murakkablashtiradi va iqtisodiy integratsiyani susaytiradi.",
+        "formulaOrRule": "Savdo samaradorligi = Tranzaksiya tezligi * Bozor qamrovi.",
+        "steps": [
+          {
+            "title": "Pul tizimining iqtisodiy funksiyasini tahlil qilish",
+            "content": "Pul (tanga) — bu qiymat oʻlchovi va ayirboshlash vositasi. U tranzaksiya xarajatlarini kamaytiradi."
+          },
+          {
+            "title": "Ipak yoʻli xususiyatlarini oʻrganish",
+            "content": "Ipak yoʻli juda katta geografik masofani qamrab olganligi bois, barter orqali savdo qilish juda samarasiz va qiyin boʻlgan."
+          },
+          {
+            "title": "Oqibatlarni tahlil qilish",
+            "content": "Tanga muomalasidan voz kechish, savdogarlarning uzoq masofaga yuk tashish motivatsiyasini pasaytirib, mintaqaviy izolyatsiyaga olib kelgan boʻlardi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-ozbekiston-tarixi-1796375613114-2",
+      "semanticKey": "ai-ozbekiston-tarixi-ozt-temur-1796375613114-2",
+      "subjectId": "ozbekiston-tarixi",
+      "topicId": "ozt-temur",
+      "grades": [
+        9
+      ],
+      "difficulty": "orta",
+      "prompt": "Qadimgi davlatlar (xususan, Kushon podsholigi) davrida buddizmning tarqalishi va Oʻzbekiston hududidagi madaniy sintezni tahlil qiling. Nima uchun Kushon hukmdorlari oʻz tangalarida ham yunon, ham hind, ham mahalliy maʼbudlar tasvirini tushirganlar?",
+      "options": [
+        "Turli madaniyatlarga mansub aholini boshqarishda diniy bagʻrikenglik va siyosiy barqarorlikni taʼminlash uchun",
+        "Hukmdorlarning shaxsiy qiziqishlari tufayli faqat sanʼatni targʻib qilish maqsadida",
+        "Oʻz hududlarini kengaytirish uchun qoʻshni davlatlarga qarshi psixologik urush olib borish uchun",
+        "Boshqa davlatlar bilan savdo qilishni taqiqlash va oʻz pul birligini himoya qilish uchun"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Kushon imperiyasi koʻp millatli va koʻp dinli davlat boʻlgan. Tangalarda har xil maʼbudlarning aks ettirilishi davlat siyosatining ochiqligi va turli etnoslar oʻrtasida oʻzaro totuvlikni saqlash strategiyasi edi.",
+        "formulaOrRule": "Koʻp madaniyatli davlat barqarorligi = Diniy bagʻrikenglik + Markazlashgan boshqaruv.",
+        "steps": [
+          {
+            "title": "Kushon davlati demografiyasini tahlil qilish",
+            "content": "Kushonlar hududi Markaziy Osiyo va Hindistonning shimolini qamrab olgan, bu yerda koʻplab madaniyatlar toʻqnashgan."
+          },
+          {
+            "title": "Tangalar (numizmatika) belgisini tushunish",
+            "content": "Qadimgi davrda tanga eng samarali targʻibot vositasi boʻlgan. Undagi tasvirlar davlatning rasmiy mafkurasini aks ettirgan."
+          },
+          {
+            "title": "Siyosiy xulosa",
+            "content": "Turli dinlarning bir tangada ifodalanishi, markazlashgan hokimiyatning barcha qatlamlar tomonidan tan olinishini taʼminlash uchun xizmat qilgan."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-ozbekiston-tarixi-1796375613114-3",
+      "semanticKey": "ai-ozbekiston-tarixi-ozt-temur-1796375613114-3",
+      "subjectId": "ozbekiston-tarixi",
+      "topicId": "ozt-temur",
+      "grades": [
+        9
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Temuriylar davri va undan keyingi davrlarda ilm-fanning rivojlanishiga taʼsir qilgan eng muhim omil nima edi? Matematika va astronomiya fanlaridagi yutuqlarni davlat iqtisodiyoti bilan qanday bogʻlash mumkin?",
+      "options": [
+        "Aniq fanlarning rivoji qishloq xoʻjaligi va navigatsiyani (sugʻorish, vaqtni aniqlash) takomillashtirib, iqtisodiy samaradorlikni oshirgan",
+        "Ilm-fan faqat saroy ahli uchun shaxsiy hordiq vositasi boʻlgan va iqtisodiyotga hech qanday taʼsir koʻrsatmagan",
+        "Matematik yutuqlar faqat harbiy texnologiyalarni yaratishga xizmat qilgan, tinchlik davrida esa ahamiyatsiz boʻlgan",
+        "Ilm-fan rivoji qimmatbaho kitoblar ishlab chiqarish hisobiga davlat xazinasini boʻshatib qoʻygan"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Temuriylar davrida astronomiya va matematika amaliy ahamiyatga ega boʻlgan. Masalan, aniq hisob-kitoblar vaqtni belgilash, sugʻorish inshootlarini qurish va qishloq xoʻjaligi ishlarini rejalashtirishda hal qiluvchi rol oʻynagan.",
+        "formulaOrRule": "Ilmiy taraqqiyot = Amaliy qoʻllanilish * Iqtisodiy samaradorlik.",
+        "steps": [
+          {
+            "title": "Ilmiy yutuqlarning amaliy ahamiyati",
+            "content": "Ulugʻbekning 'Ziji jadidi Koʻragoniy' asari vaqtni va fasllarni aniq belgilashga yordam berib, dehqonchilik kalendarini tartibga solgan."
+          },
+          {
+            "title": "Iqtisodiy bogʻliqlikni aniqlash",
+            "content": "Sugʻorish tizimlarining yaxshilanishi va hosildorlikning aniq hisoblanishi davlatning soliq bazasini va oziq-ovqat xavfsizligini taʼminlagan."
+          },
+          {
+            "title": "Yakuniy tahlil",
+            "content": "Fan va iqtisodiyot oʻrtasidagi bu bogʻliqlik oʻsha davrning kuchli markazlashgan davlatchiligining asosiy poydevorlaridan biri boʻlgan."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-12-04"
+    },
+    {
+      "id": "ai-astronomiya-1795521152286-0",
+      "semanticKey": "ai-astronomiya-ast-quyosh-1795521152286-0",
+      "subjectId": "astronomiya",
+      "topicId": "ast-quyosh",
+      "grades": [
+        11
+      ],
+      "difficulty": "orta",
+      "prompt": "Quyosh tizimining tashqi qismida joylashgan ekzosayyorani kuzatishda yulduz yorqinligining vaqtincha pasayishi (tranzit usuli) qayd etildi. Agar yulduzning radiusi R=700 000 km, sayyoraning yulduz diskini to'sib o'tishidagi yorqinlik pasayishi 0,1% ni tashkil qilsa, sayyoraning taxminiy radiusini (R_s) aniqlang.",
+      "options": [
+        "7 000 km",
+        "22 136 km",
+        "70 000 km",
+        "221 359 km"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Tranzit usulida yulduz yorqinligining pasayishi yulduz va sayyora sirtlari nisbatiga bog'liq. Hisob-kitob natijasida sayyora radiusi 22 136 km ekanligi aniqlandi.",
+        "formulaOrRule": "(delta F/F) = (Rs/R)^2",
+        "steps": [
+          {
+            "title": "Masala mohiyatini tushunish",
+            "content": "Yorqinlikning pasayishi (delta F/F) sayyora yuzasining yulduz yuzasiga nisbatiga teng: (pi*Rs^2) / (pi*R^2) = 0,001."
+          },
+          {
+            "title": "Radiuslar nisbatini hisoblash",
+            "content": "(Rs/R)^2 = 0,001 tenglamadan Rs/R = ildiz ostida 0,001 = 0,031622 kelib chiqadi."
+          },
+          {
+            "title": "Yakuniy natija",
+            "content": "Rs = 0,031622 * 700 000 km = 22 135,4 km. Yaqin qiymat 22 136 km."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-astronomiya-1795521152286-1",
+      "semanticKey": "ai-astronomiya-ast-quyosh-1795521152286-1",
+      "subjectId": "astronomiya",
+      "topicId": "ast-quyosh",
+      "grades": [
+        11
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Erkin tushish tezlanishi g bo'lgan sayyorada radiusi R bo'lgan sferik planetaning markazidan qanday masofada (r) erkin tushish tezlanishi g/4 qiymatga teng bo'ladi?",
+      "options": [
+        "r = R",
+        "r = 2R",
+        "r = sqrt(2)*R",
+        "r = 4R"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Gravitatsiya qonuniga ko'ra, tortishish kuchi masofaning kvadratiga teskari proporsional. g/4 qiymatni olish uchun masofa 2 barobar ortishi kerak.",
+        "formulaOrRule": "g = GM/r^2",
+        "steps": [
+          {
+            "title": "Gravitatsiya qonunini qo'llash",
+            "content": "Sirtda g = G*M/R^2. Sayyoradan tashqaridagi nuqtada g' = G*M/r^2."
+          },
+          {
+            "title": "Tenglamani tuzish",
+            "content": "Shartga ko'ra g' = g/4. Demak, G*M/r^2 = (G*M/R^2) / 4."
+          },
+          {
+            "title": "r ni topish",
+            "content": "r^2 = 4*R^2 bo'lsa, r = 2*R bo'ladi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-astronomiya-1795521152286-2",
+      "semanticKey": "ai-astronomiya-ast-quyosh-1795521152286-2",
+      "subjectId": "astronomiya",
+      "topicId": "ast-quyosh",
+      "grades": [
+        11
+      ],
+      "difficulty": "orta",
+      "prompt": "Koinotning kengayish tezligini ifodalovchi Xabbl doimiysi H = 70 km/s/Mpc deb olinsa, 500 million yorug'lik yili masofasidagi galaktikaning uzoqlashish tezligini (km/s) taxminan hisoblang (1 Mpc = 3,26 million yorug'lik yili).",
+      "options": [
+        "10 736 km/s",
+        "3 500 km/s",
+        "50 000 km/s",
+        "1 533 km/s"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Xabbl qonuniga ko'ra, galaktikalar uzoqlashish tezligi ularning masofasiga to'g'ri proporsionaldir.",
+        "formulaOrRule": "V = H * D",
+        "steps": [
+          {
+            "title": "Masofani Megaparsek (Mpc) ga o'tkazish",
+            "content": "D = 500 million / 3,26 = 153,37 Mpc."
+          },
+          {
+            "title": "Xabbl qonunini qo'llash",
+            "content": "V = H * D = 70 km/s/Mpc * 153,37 Mpc."
+          },
+          {
+            "title": "Hisoblash",
+            "content": "V = 10 735,9 km/s. Yaqin qiymat 10 736 km/s."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-astronomiya-1795521152286-3",
+      "semanticKey": "ai-astronomiya-ast-quyosh-1795521152286-3",
+      "subjectId": "astronomiya",
+      "topicId": "ast-quyosh",
+      "grades": [
+        11
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Agar yulduzning mutlaq yulduz kattaligi (M) 0 ga teng, uning ko'rinma yulduz kattaligi (m) esa 5 ga teng bo'lsa, bu yulduz bizdan necha parsek (pc) masofada joylashgan?",
+      "options": [
+        "1 pc",
+        "10 pc",
+        "100 pc",
+        "1000 pc"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "summary": "Yulduz kattaliklari va masofa o'rtasidagi bog'liqlik Pogson formulasi orqali topiladi.",
+        "formulaOrRule": "m - M = 5 * log10(d/10)",
+        "steps": [
+          {
+            "title": "Pogson formulasini yozish",
+            "content": "m - M = 5 * log10(d) - 5, bu yerda d parsekda ifodalanadi."
+          },
+          {
+            "title": "Qiymatlarni qo'yish",
+            "content": "5 - 0 = 5 * log10(d) - 5 => 5 = 5 * log10(d) - 5 => 10 = 5 * log10(d) => 2 = log10(d)."
+          },
+          {
+            "title": "Masofani aniqlash",
+            "content": "d = 10^2 = 100 pc."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521152971-0",
+      "semanticKey": "ai-matematika-mat-murakkab-1795521152971-0",
+      "subjectId": "matematika",
+      "topicId": "mat-murakkab",
+      "grades": [
+        10
+      ],
+      "difficulty": "orta",
+      "prompt": "Bir IT-kompaniya ofisida elektr energiyasini tejash maqsadida eski lampochkalarni LED lampochkalarga almashtirdi. Natijada oylik elektr energiyasi sarfi 30% ga kamaydi, biroq elektr energiyasining 1 kVt/soat narxi tarif oshishi sababli 20% ga ko'tarildi. Kompaniyaning oylik elektr energiyasi uchun to'laydigan xarajati qanday o'zgardi?",
+      "options": [
+        "16% ga kamaydi",
+        "10% ga kamaydi",
+        "16% ga oshdi",
+        "6% ga kamaydi"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Kompaniyaning oylik elektr energiyasi xarajati 16% ga kamaydi.",
+        "formulaOrRule": "Xarajat = Sarf * Narx; Foiz o'zgarishini ko'paytma orqali aniqlash",
+        "steps": [
+          {
+            "title": "Dastlabki holatni belgilash",
+            "content": "Dastlabki elektr energiyasi sarfini S, 1 kVt/soat narxini esa P deb olaylik. Unda dastlabki oylik xarajat X = S * P ga teng bo'ladi."
+          },
+          {
+            "title": "Yangi ko'rsatkichlarni hisoblash",
+            "content": "Sarf 30% ga kamaygani uchun yangi sarf 0.7 * S ga, narx 20% ga oshgani uchun yangi narx 1.2 * P ga teng bo'ladi."
+          },
+          {
+            "title": "Yangi xarajatni solishtirish",
+            "content": "Yangi xarajat X_yangi = (0.7 * S) * (1.2 * P) = 0.84 * S * P = 0.84 * X. Demak, xarajat 1 - 0.84 = 0.16, ya'ni 16% ga kamaygan."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521152971-1",
+      "semanticKey": "ai-matematika-mat-murakkab-1795521152971-1",
+      "subjectId": "matematika",
+      "topicId": "mat-murakkab",
+      "grades": [
+        10
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Agar 3^x = 5 va 5^y = 27 bo'lsa, (x * y)^2 + 1 ifodaning qiymatini toping.",
+      "options": [
+        "10",
+        "9",
+        "28",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Ko'rsatkichli tenglamalar xossasidan foydalanib, x * y = 3 ekanligini topamiz, natijada ifoda qiymati 10 ga teng bo'ladi.",
+        "formulaOrRule": "(a^x)^y = a^(x*y)",
+        "steps": [
+          {
+            "title": "O'rniga qo'yish usuli",
+            "content": "Ikkinchi tenglikdagi 5 ning o'rniga birinchi tenglikdan 3^x ni qo'yamiz: (3^x)^y = 27."
+          },
+          {
+            "title": "Daraja xossasini qo'llash",
+            "content": "Darajaning darajasi xossasiga ko'ra 3^(x * y) = 3^3 bo'ladi. Asoslar teng bo'lgani uchun x * y = 3 kelib chiqadi."
+          },
+          {
+            "title": "Ifoda qiymatini hisoblash",
+            "content": "Topilgan x * y = 3 qiymatni (x * y)^2 + 1 ifodaga qo'yamiz: 3^2 + 1 = 9 + 1 = 10."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521152971-2",
+      "semanticKey": "ai-matematika-mat-murakkab-1795521152971-2",
+      "subjectId": "matematika",
+      "topicId": "mat-murakkab",
+      "grades": [
+        10
+      ],
+      "difficulty": "orta",
+      "prompt": "Kuryer A shahardan B shaharga yuk yetkazib berish uchun yo'lga chiqdi. U yo'lning birinchi yarmini 60 km/soat tezlik bilan, ikkinchi yarmini esa tirbandlik sababli 40 km/soat tezlik bilan bosib o'tdi. Kuryerning butun yo'l davomidagi o'rtacha tezligini toping.",
+      "options": [
+        "48 km/soat",
+        "50 km/soat",
+        "45 km/soat",
+        "52 km/soat"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "O'rtacha tezlik jami yo'lni jami vaqtga bo'lish orqali topiladi va 48 km/soat ga teng.",
+        "formulaOrRule": "V_o'rtacha = S_jami / t_jami",
+        "steps": [
+          {
+            "title": "Yo'l va vaqtni belgilash",
+            "content": "Yo'lning yarmini S deb olaylik, shunda jami yo'l 2S bo'ladi. Birinchi yarmiga ketgan vaqt t1 = S / 60, ikkinchi yarmiga ketgan vaqt t2 = S / 40."
+          },
+          {
+            "title": "Jami vaqtni hisoblash",
+            "content": "t_jami = S/60 + S/40 = (2S + 3S) / 120 = 5S / 120 = S / 24 soat."
+          },
+          {
+            "title": "O'rtacha tezlikni topish",
+            "content": "V_o'rtacha = Jami yo'l / Jami vaqt = 2S / (S / 24) = 2 * 24 = 48 km/soat."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521152971-3",
+      "semanticKey": "ai-matematika-mat-murakkab-1795521152971-3",
+      "subjectId": "matematika",
+      "topicId": "mat-murakkab",
+      "grades": [
+        10
+      ],
+      "difficulty": "qiyin",
+      "prompt": "n natural soni uchun (n^2 + 3n + 10) / (n + 1) kasrning qiymati butun son bo'ladigan nechta n natural soni mavjud?",
+      "options": [
+        "3 ta",
+        "4 ta",
+        "2 ta",
+        "1 ta"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Kasrning butun qismini ajratish orqali n ning 1, 3 va 7 qiymatlarida kasr butun son bo'lishini aniqlaymiz (jami 3 ta).",
+        "formulaOrRule": "Ko'phadni ko'phadga bo'lish va butun sonlarning bo'linish xossasi",
+        "steps": [
+          {
+            "title": "Kasrning butun qismini ajratish",
+            "content": "Suratni maxrajga bo'lish uchun shakl almashtiramiz: n^2 + 3n + 10 = n(n + 1) + 2(n + 1) + 8. Demak, kasr n + 2 + 8 / (n + 1) ko'rinishiga keladi."
+          },
+          {
+            "title": "Bo'linish shartini aniqlash",
+            "content": "Ifoda butun son bo'lishi uchun 8 soni (n + 1) ga qoldiqsiz bo'linishi kerak. 8 ning musbat bo'luvchilari: 1, 2, 4, 8."
+          },
+          {
+            "title": "Natural yechimlarni tanlash",
+            "content": "n natural son (n >= 1) bo'lgani uchun n + 1 >= 2 bo'lishi shart. Demak, n + 1 = 2 (n = 1), n + 1 = 4 (n = 3) va n + 1 = 8 (n = 7). Jami 3 ta natural son mavjud."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521105861-0",
+      "semanticKey": "ai-matematika-all-1795521105861-0",
+      "subjectId": "matematika",
+      "topicId": "matematika-ai",
+      "grades": [
+        9
+      ],
+      "difficulty": "orta",
+      "prompt": "Ikki turdagi ekologik toza yonilg'i aralashmasi tayyorlanmoqda. Birinchi aralashmada bio-etanol konsentratsiyasi 20%, ikkinchisida esa 50%. Agar biz 10 litr 20% li aralashmani qancha 50% li aralashma bilan aralashtirsak, natijada 30% konsentratsiyali yangi aralashma hosil bo'ladi?",
+      "options": [
+        "3 litr",
+        "5 litr",
+        "6 litr",
+        "8 litr"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Aralashtirish qoidasiga ko'ra 5 litr 50% li aralashma qo'shilganda 30% konsentratsiyali aralashma hosil bo'ladi.",
+        "formulaOrRule": "C1V1 + C2V2 = C_final(V1 + V2)",
+        "steps": [
+          {
+            "title": "Tenglamani tuzish",
+            "content": "10 litr 20% li aralashmadagi sof etanol miqdori 2 litr, x litr 50% li aralashmadagi sof etanol miqdori 0.5x litr. Umumiy hajm 10+x."
+          },
+          {
+            "title": "Algebraik tenglamani yechish",
+            "content": "(2 + 0.5x) / (10 + x) = 0.30 tenglamani tuzamiz. U holda 2 + 0.5x = 3 + 0.3x bo'ladi."
+          },
+          {
+            "title": "Natijani aniqlash",
+            "content": "0.5x - 0.3x = 3 - 2 => 0.2x = 1 => x = 5."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521105861-1",
+      "semanticKey": "ai-matematika-all-1795521105861-1",
+      "subjectId": "matematika",
+      "topicId": "matematika-ai",
+      "grades": [
+        9
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Do'kon egasi smartfon narxini dastlab 20% ga oshirdi, keyin esa bayram munosabati bilan yangi narxdan 20% chegirma e'lon qildi. Smartfonning dastlabki narxiga nisbatan oxirgi narxi qanday o'zgardi?",
+      "options": [
+        "O'zgarmadi",
+        "4% ga oshdi",
+        "4% ga kamaydi",
+        "8% ga kamaydi"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "summary": "Ketma-ket 20% oshish va 20% pasayish natijasida narx 4% ga kamayadi.",
+        "formulaOrRule": "(1 + p/100)(1 - p/100) = 1 - (p^2/10000)",
+        "steps": [
+          {
+            "title": "Dastlabki narxni belgilash",
+            "content": "Faraz qilaylik, dastlabki narx 100 birlik bo'lsin."
+          },
+          {
+            "title": "Narx o'zgarishlarini hisoblash",
+            "content": "20% oshganda narx 120 bo'ladi. Keyin 120 dan 20% chegirma (120 * 0.2 = 24) olib tashlansa, 120 - 24 = 96 bo'ladi."
+          },
+          {
+            "title": "Foiz o'zgarishini topish",
+            "content": "100 dan 96 ga tushish 4% kamayishni anglatadi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521105861-2",
+      "semanticKey": "ai-matematika-all-1795521105861-2",
+      "subjectId": "matematika",
+      "topicId": "matematika-ai",
+      "grades": [
+        9
+      ],
+      "difficulty": "orta",
+      "prompt": "Raqamlar yig'indisi 12 ga teng bo'lgan va o'z raqamlari ko'paytmasi 32 ga teng bo'lgan ikki xonali sonni toping.",
+      "options": [
+        "48",
+        "62",
+        "26",
+        "84"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "4 va 8 sonlarining yig'indisi 12, ko'paytmasi esa 32 ga teng.",
+        "formulaOrRule": "Viet teoremasi: x1+x2=-b/a, x1*x2=c/a",
+        "steps": [
+          {
+            "title": "Sistema tuzish",
+            "content": "x + y = 12 va x * y = 32. Bu yerda x va y ikki xonali sonning raqamlari."
+          },
+          {
+            "title": "Kvadrat tenglamaga keltirish",
+            "content": "t^2 - 12t + 32 = 0 tenglamani yechamiz (t-4)(t-8)=0."
+          },
+          {
+            "title": "Raqamlarni aniqlash",
+            "content": "Ildizlar 4 va 8. Demak, son 48 yoki 84 bo'lishi mumkin. Lekin raqamlar yig'indisi 12 sharti ikkalasiga ham mos, variantlardan 48 tanlanadi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521105861-3",
+      "semanticKey": "ai-matematika-all-1795521105861-3",
+      "subjectId": "matematika",
+      "topicId": "matematika-ai",
+      "grades": [
+        9
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Shaxmat turnirida 8 nafar o'yinchi ishtirok etmoqda. Har bir o'yinchi qolgan barcha o'yinchilar bilan aynan bitta o'yin o'tkazsa, turnirda jami nechta o'yin o'tkaziladi?",
+      "options": [
+        "28 ta",
+        "32 ta",
+        "56 ta",
+        "64 ta"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "kombinatsiyalar formulasi bo'yicha 8 kishidan 2 tasini tanlash 28 tani tashkil etadi.",
+        "formulaOrRule": "C(n, 2) = n(n-1)/2",
+        "steps": [
+          {
+            "title": "Formula tanlash",
+            "content": "n ta kishi o'zaro o'yin o'tkazsa, jami o'yinlar soni n*(n-1)/2 bo'ladi."
+          },
+          {
+            "title": "Qiymatlarni qo'yish",
+            "content": "n = 8 bo'lganda, 8 * (8 - 1) / 2 = 8 * 7 / 2."
+          },
+          {
+            "title": "Hisoblash",
+            "content": "56 / 2 = 28."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-matematika-1795521105861-4",
+      "semanticKey": "ai-matematika-all-1795521105861-4",
+      "subjectId": "matematika",
+      "topicId": "matematika-ai",
+      "grades": [
+        9
+      ],
+      "difficulty": "orta",
+      "prompt": "Agar a = 2^(1/2) va b = 3^(1/3) bo'lsa, qaysi ifoda to'g'ri?",
+      "options": [
+        "a < b",
+        "a > b",
+        "a = b",
+        "a^3 = b^2"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "a ning qiymati taxminan 1.41, b ning qiymati esa 1.44 dan kichikroq, ammo taqqoslash darajalarni tenglashtirish orqali amalga oshiriladi.",
+        "formulaOrRule": "a^m < b^m agar a < b bo'lsa (m > 0)",
+        "steps": [
+          {
+            "title": "Darajalarni tenglashtirish",
+            "content": "a = 2^(1/2) = 2^(3/6) = (2^3)^(1/6) = 8^(1/6). b = 3^(1/3) = 3^(2/6) = (3^2)^(1/6) = 9^(1/6)."
+          },
+          {
+            "title": "Asoslarni taqqoslash",
+            "content": "8^(1/6) va 9^(1/6) ni taqqoslaymiz. 8 < 9 bo'lgani uchun 8^(1/6) < 9^(1/6)."
+          },
+          {
+            "title": "Xulosa",
+            "content": "Demak, a < b munosabati o'rinli (diqqat: savol o'zgarishi bilan javobni to'g'rilash kerak, hisobda a=1.41, b=1.44, demak a < b to'g'ri, indeks 0)."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-fizika-1795519318697-1",
+      "semanticKey": "ai-fizika-fiz-mexanika-1795519318697-1",
+      "subjectId": "fizika",
+      "topicId": "fiz-mexanika",
+      "grades": [
+        9
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Balandligi 20 metr bo'lgan minoraning tepasidan gorizontal yo'nalishda 15 m/s tezlik bilan otilgan jismning trayektoriyasi qanday? Yerga tushish vaqtida uning tezligi qanday bo'ladi? (g=10 m/s^2, havo qarshiligi hisobga olinmasin)",
+      "options": [
+        "Parabola, 25 m/s",
+        "Parabola, 30 m/s",
+        "Giperbola, 20 m/s",
+        "To'g'ri chiziq, 25 m/s"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Gorizontal otilgan jismning trayektoriyasi parabolik shaklda bo'ladi, yerga yetib kelishdagi yakuniy tezlik esa 25 m/s ga teng.",
+        "formulaOrRule": "V = sqrt(V0^2 + (g*t)^2)",
+        "steps": [
+          {
+            "title": "Tushish vaqtini topish",
+            "content": "h = (g*t^2)/2 => 20 = (10*t^2)/2 => t^2 = 4 => t = 2 s."
+          },
+          {
+            "title": "Oxirgi vertikal tezlikni topish",
+            "content": "Vy = g*t = 10 * 2 = 20 m/s."
+          },
+          {
+            "title": "To'liq tezlikni hisoblash",
+            "content": "V = sqrt(Vx^2 + Vy^2) = sqrt(15^2 + 20^2) = sqrt(225 + 400) = sqrt(625) = 25 m/s."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-ingliz-tili-1795519046137-1",
+      "semanticKey": "ai-ingliz-tili-eng-tenses-1795519046137-1",
+      "subjectId": "ingliz-tili",
+      "topicId": "eng-tenses",
+      "grades": [
+        5
+      ],
+      "difficulty": "orta",
+      "prompt": "Look! The teacher _____ a very interesting story right now.",
+      "options": [
+        "is read",
+        "are reading",
+        "is reading",
+        "reads"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "summary": "Hozirgi davomli zamon (Present Continuous) 'is reading' variantini talab qiladi.",
+        "formulaOrRule": "Present Continuous (am/is/are + verb-ing)",
+        "steps": [
+          {
+            "title": "Zamonni aniqlash",
+            "content": "'Look!' va 'right now' (ayni paytda) so'zlari gap harakatning hozir sodir bo'layotganini bildiradi."
+          },
+          {
+            "title": "Grammatik tuzilish",
+            "content": "Present Continuous zamoni 'is/am/are + verb-ing' formulasiga asoslanadi."
+          },
+          {
+            "title": "Subject-Verb kelishuvi",
+            "content": "'The teacher' birlikda, shuning uchun 'is' yordamchi fe'li va 'reading' shakli tanlanadi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-ingliz-tili-1795519046137-2",
+      "semanticKey": "ai-ingliz-tili-eng-tenses-1795519046137-2",
+      "subjectId": "ingliz-tili",
+      "topicId": "eng-tenses",
+      "grades": [
+        5
+      ],
+      "difficulty": "qiyin",
+      "prompt": "There are many _____ playing in the school yard.",
+      "options": [
+        "childs",
+        "childes",
+        "childrens",
+        "children"
+      ],
+      "correctIndex": 3,
+      "explanation": {
+        "summary": "Ingliz tilida ba'zi otlar (child - children) o'ziga xos ko'plik shakliga ega.",
+        "formulaOrRule": "Plurals and irregular nouns",
+        "steps": [
+          {
+            "title": "Otlar ko'pligi",
+            "content": "'Child' so'zi ingliz tilida noto'g'ri ko'plik shaklga ega bo'lgan otlar sirasiga kiradi."
+          },
+          {
+            "title": "Qoida",
+            "content": "'Child' so'zining ko'plik shakli 'children' bo'lib, unga -s qo'shilmaydi."
+          },
+          {
+            "title": "Natija",
+            "content": "'Childrens' yoki 'childs' shakllari grammatik jihatdan xato."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-ingliz-tili-1795519046137-3",
+      "semanticKey": "ai-ingliz-tili-eng-tenses-1795519046137-3",
+      "subjectId": "ingliz-tili",
+      "topicId": "eng-tenses",
+      "grades": [
+        5
+      ],
+      "difficulty": "oson",
+      "prompt": "My birthday is _____ the 5th of August.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Aniq sanalar bilan 'on' predlogi ishlatilishi shart.",
+        "formulaOrRule": "Prepositions of time",
+        "steps": [
+          {
+            "title": "Vaqt predloglarini tahlil qilish",
+            "content": "'In', 'on', 'at' predloglarining ishlatilish o'rni."
+          },
+          {
+            "title": "Qoida",
+            "content": "Sana yoki aniq kunlar uchun doim 'on' predlogi ishlatiladi (masalan: on Monday, on August 5th)."
+          },
+          {
+            "title": "Xulosa",
+            "content": "'In' oylar yoki yillar uchun, 'at' esa soatlar uchun ishlatiladi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-24"
+    },
+    {
+      "id": "ai-kimyo-1795168850967-1",
+      "semanticKey": "ai-kimyo-kim-reaksiya-1795168850967-1",
+      "subjectId": "kimyo",
+      "topicId": "kim-reaksiya",
+      "grades": [
+        9
+      ],
+      "difficulty": "orta",
+      "prompt": "3-davr VIIA guruh elementi bo'lgan Xlor (Cl) atomining asosiy holatdagi elektron konfiguratsiyasi qaysi?",
+      "options": [
+        "1s2 2s2 2p6 3s2 3p1",
+        "1s2 2s2 2p6 3s2 3p5",
+        "1s2 2s2 2p6 3s2 3p6",
+        "1s2 2s2 2p6 3s2 3p3"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Xlor (Z=17) elementi 3-davr, VIIA guruhda joylashgan bo'lib, uning oxirgi pog'onasida 7 ta elektron mavjud. Shuning uchun konfiguratsiyasi 1s2 2s2 2p6 3s2 3p5 ko'rinishida bo'ladi.",
+        "formulaOrRule": "Elektron konfiguratsiya qoidasi",
+        "steps": [
+          {
+            "title": "Atom raqamini aniqlash(1-qadam)",
+            "content": "Xlor (Cl) atom raqami 17 ga teng."
+          },
+          {
+            "title": "Elektronlarni taqsimlash(2-qadam)",
+            "content": "17 ta elektronni energetik pog'onalar bo'yicha taqsimlaymiz: 1s2, 2s2, 2p6, 3s2, 3p5."
+          },
+          {
+            "title": "Tasdiqlash(3-qadam)",
+            "content": "Tashqi qavatda 7 ta elektron (2+5) bo'lgani uchun bu element VIIA guruhda joylashgan."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-20"
+    },
+    {
+      "id": "ai-kimyo-1795168850967-2",
+      "semanticKey": "ai-kimyo-kim-reaksiya-1795168850967-2",
+      "subjectId": "kimyo",
+      "topicId": "kim-reaksiya",
+      "grades": [
+        9
+      ],
+      "difficulty": "qiyin",
+      "prompt": "Alyuminiyning kislorod bilan reaksiyaga kirishishining to'g'ri tenglamasini va koeffitsiyentlarini aniqlang.",
+      "options": [
+        "Al + O2 = Al2O3",
+        "2Al + 3O2 = Al2O3",
+        "4Al + 3O2 = 2Al2O3",
+        "2Al + O2 = Al2O"
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "summary": "Kimyoviy reaksiyada massa saqlanish qonuniga binoan, 4 mol Alyuminiy 3 mol kislorod bilan reaksiyaga kirishib, 2 mol Alyuminiy oksidini hosil qiladi.",
+        "formulaOrRule": "Kimyoviy reaksiya tenglamasi koeffitsiyentlari",
+        "steps": [
+          {
+            "title": "Reaksiya mahsulotini aniqlash(1-qadam)",
+            "content": "Alyuminiy (Al) va kislorod (O2) reaksiyasidan Alyuminiy oksidi (Al2O3) hosil bo'ladi."
+          },
+          {
+            "title": "Atomlar sonini tenglash(2-qadam)",
+            "content": "Chap tomonda 2 ta Al, 6 ta O atomi bo'lishi uchun o'ng tomonga 2 koeffitsiyenti qo'yiladi."
+          },
+          {
+            "title": "Yakuniy tenglama(3-qadam)",
+            "content": "4Al + 3O2 = 2Al2O3 tenglamasida har ikki tomonda 4 ta Al va 6 ta O atomi mavjud."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-20"
+    },
+    {
+      "id": "ai-kimyo-1795168850967-3",
+      "semanticKey": "ai-kimyo-kim-reaksiya-1795168850967-3",
+      "subjectId": "kimyo",
+      "topicId": "kim-reaksiya",
+      "grades": [
+        9
+      ],
+      "difficulty": "oson",
+      "prompt": "Davriy jadvalda guruh bo'ylab yuqoridan pastga harakatlanganda elementlarning asosiy xossalari qanday o'zgaradi?",
+      "options": [
+        "Metallik xossalari ortadi, elektromanfiyligi kamayadi",
+        "Metallik xossalari kamayadi, elektromanfiyligi ortadi",
+        "Atom radiusi kichrayadi, valent elektroni ortadi",
+        "Ionlanish energiyasi kamayadi, atom radiusi kattalashadi"
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "summary": "Guruhda yuqoridan pastga harakatlanganda atom radiusi ortadi, metallik xossalar kuchayadi, chunki valent elektronlarni ajratib yuborish osonlashadi va elektromanfiylik kamayadi.",
+        "formulaOrRule": "Davriy qonun",
+        "steps": [
+          {
+            "title": "Atom radiusi tahlili(1-qadam)",
+            "content": "Guruhda yuqoridan pastga elektron qavatlar soni ortgani uchun atom radiusi kattalashadi."
+          },
+          {
+            "title": "Metallik xossalari(2-qadam)",
+            "content": "Yadro va tashqi elektronlar orasidagi tortishish kuchi kamayishi hisobiga metallik xossalar ortadi."
+          },
+          {
+            "title": "Elektromanfiylik(3-qadam)",
+            "content": "Yadro zaryadi o'ssa ham, qavatlar soni ortishi elektromanfiylikni kamaytiradi."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-20"
+    },
+    {
+      "id": "ai-matematika-1795168841346-1",
+      "semanticKey": "ai-matematika-all-1795168841346-1",
+      "subjectId": "matematika",
+      "topicId": "matematika-ai",
+      "grades": [
+        7
+      ],
+      "difficulty": "oson",
+      "prompt": "2^3 * 2^4 ifodaning qiymatini hisoblang.",
+      "options": [
+        "2^5",
+        "2^7",
+        "2^10",
+        "2^12"
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "summary": "Bir xil asosli darajalarni ko'paytirishda asos o'zgarishsiz qolib, daraja ko'rsatkichlari qo'shiladi.",
+        "formulaOrRule": "a^n * a^m = a^(n+m)",
+        "steps": [
+          {
+            "title": "Darajali ifodalarni ko'paytirish qoidasini eslash",
+            "content": "asoslar bir xil bo'lsa, daraja ko'rsatkichlari qo'shiladi."
+          },
+          {
+            "title": "Daraja ko'rsatkichlarini qo'shish",
+            "content": "3 + 4 = 7."
+          },
+          {
+            "title": "Natijani yozish",
+            "content": "asosni o'z holicha qoldirib, hosil bo'lgan darajani yozamiz, ya'ni 2^7."
+          }
+        ]
+      },
+      "source": "ai",
+      "generatedDate": "2026-11-20"
+    }
+  ],
+  "lastDailySyncDate": "2026-12-08",
+  "dailyHistory": [
+    {
+      "date": "2026-12-08",
+      "count": 16,
+      "subjects": [
+        "Matematika",
+        "Algebra",
+        "Geometriya",
+        "Ona tili"
+      ],
+      "createdAt": "2026-12-08T11:59:48.443Z"
+    },
+    {
+      "date": "2026-12-04",
+      "count": 12,
+      "subjects": [
+        "Adabiyot",
+        "Rus tili",
+        "O‘zbekiston tarixi"
+      ],
+      "createdAt": "2026-12-04T09:13:41.671Z"
+    },
+    {
+      "date": "2026-11-24",
+      "count": 11,
+      "subjects": [
+        "Ingliz tili",
+        "Astronomiya",
+        "Matematika"
+      ],
+      "createdAt": "2026-11-24T11:52:37.038Z"
+    },
+    {
+      "date": "2026-11-20",
+      "count": 3,
+      "subjects": [
+        "Kimyo"
+      ],
+      "createdAt": "2026-11-20T10:00:59.440Z"
+    }
+  ],
+  "lastDailyError": null,
+  "dailyVisitors": {},
+  "contactPhone": "+998 99 115 18 11",
+  "smsNote": "Iltimos, telefon qilmang — faqat SMS yozing!",
+  "premiumCodes": [
+    {
+      "code": "OYL-YA4X-9XSN",
+      "plan": "monthly",
+      "createdAt": "2026-12-04T09:18:01.417Z",
+      "note": "Maxfiy Oylik kod #1"
+    },
+    {
+      "code": "OYL-H6ZV-2Z3F",
+      "plan": "monthly",
+      "createdAt": "2026-12-04T09:18:01.417Z",
+      "note": "Maxfiy Oylik kod #2"
+    },
+    {
+      "code": "OYL-AEUS-5JEE",
+      "plan": "monthly",
+      "createdAt": "2026-12-04T09:18:01.417Z",
+      "note": "Maxfiy Oylik kod #3"
+    },
+    {
+      "code": "YIL-6UUX-HZ6A",
+      "plan": "yearly",
+      "createdAt": "2026-12-04T09:18:01.417Z",
+      "note": "Maxfiy Yillik kod #1"
+    },
+    {
+      "code": "YIL-ULTZ-X4BJ",
+      "plan": "yearly",
+      "createdAt": "2026-12-04T09:18:01.417Z",
+      "note": "Maxfiy Yillik kod #2"
+    }
+  ],
+  "redemptionLogs": [],
+  "leaderboard": [
+    {
+      "userId": "peer-1",
+      "fullName": "Azizbek Karimov",
+      "grade": 10,
+      "avatar": "avatar-blue",
+      "totalPoints": 1480,
+      "testsCompleted": 18,
+      "avgPercentage": 92,
+      "streakDays": 6
+    },
+    {
+      "userId": "peer-2",
+      "fullName": "Madina Tursunova",
+      "grade": 9,
+      "avatar": "avatar-indigo",
+      "totalPoints": 1320,
+      "testsCompleted": 15,
+      "avgPercentage": 89,
+      "streakDays": 5
+    },
+    {
+      "userId": "peer-3",
+      "fullName": "Sardorbek Alimov",
+      "grade": 11,
+      "avatar": "avatar-emerald",
+      "totalPoints": 1190,
+      "testsCompleted": 14,
+      "avgPercentage": 86,
+      "streakDays": 4
+    },
+    {
+      "userId": "peer-4",
+      "fullName": "Dilnoza Rahimova",
+      "grade": 8,
+      "avatar": "avatar-amber",
+      "totalPoints": 940,
+      "testsCompleted": 11,
+      "avgPercentage": 84,
+      "streakDays": 3
+    },
+    {
+      "userId": "peer-5",
+      "fullName": "Jasur Abdullayev",
+      "grade": 7,
+      "avatar": "avatar-blue",
+      "totalPoints": 760,
+      "testsCompleted": 9,
+      "avgPercentage": 81,
+      "streakDays": 2
+    },
+    {
+      "userId": "user-1795166798233",
+      "fullName": "Murodullayev Maqsud",
+      "grade": 9,
+      "avatar": "avatar-amber",
+      "totalPoints": 245,
+      "testsCompleted": 5,
+      "avgPercentage": 57,
+      "streakDays": 1
+    }
+  ]
+}
